@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>December 12th — Three Hearts, One Birthday 🎀🎂</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <audio id="rayvanny-song" src="birthday.mp3" loop></audio>
+    <div id="sky-canvas"></div>
+    <div id="burst-layer"></div>
+
+    <section class="intro-screen" id="intro-screen" onclick="openSurprise()">
+        <div class="cute-envelope">
+            <span class="bow-top">🎀</span>
+            <span class="cute-pill">✨ DECEMBER 12TH • TODAY IS OUR DAY ✨</span>
+            <div class="pulse-heart">❤️</div>
+            <h1>Three Hearts.<br>One Special Day.</h1>
+            <p class="tap-hint">Tap anywhere to burst the love & play our birthday song 🎶💖</p>
+        </div>
+    </section>
+
+    <main class="stage-wrapper hidden" id="stage-wrapper">
+        <header class="cute-header">
+            <div class="header-left">
+                <span>🎀 DEC 12TH • HAPPY BIRTHDAY TO US!</span>
+            </div>
+            <div class="cute-countdown" id="countdown">
+                <span><b id="days">00</b>d</span> •
+                <span><b id="hours">00</b>h</span> •
+                <span><b id="minutes">00</b>m</span> •
+                <span><b id="seconds">00</b>s</span>
+            </div>
+            <div class="music-badge" id="music-pill">🎶 Playing: Rayvanny - Happy Birthday</div>
+        </header>
+
+        <section class="scrapbook-stage">
+            <div class="cute-frame filter-peachy" id="media-side">
+                <span class="washi-left"></span>
+                <span class="washi-right"></span>
+                <span class="top-bow">🎀</span>
+                <span class="corner-charm" id="slide-emoji">💖</span>
+                <span class="filter-pill" id="filter-chip">🍑 Peachy Glow</span>
+
+                <div class="photo-window">
+                    <img id="slide-img" src="images/Couple/photo-1.jpeg" alt="Sweet Memory">
+                </div>
+
+                <div class="cute-caption-bar">
+                    <span id="frame-caption">✨ Sweetest Memories ✨</span>
+                </div>
+
+                <div class="timer-line">
+                    <div class="timer-fill" id="timer-fill"></div>
+                </div>
+            </div>
+
+            <div class="note-side" id="text-side">
+                <span class="sweet-tag" id="who-badge">❤️ TWO HEARTS, ONE DAY</span>
+                <h2 id="msg-title">Best Birthday Twin Ever!</h2>
+                <p id="msg-body">
+                    Sharing December 12th with the person who makes my heart smile every single day is the sweetest gift. Keep shining, sweetheart—our brightest days are ahead! 🥰
+                </p>
+                <div class="slide-dots" id="slide-dots"></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="slides.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
